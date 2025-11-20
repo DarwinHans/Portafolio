@@ -1,2 +1,2 @@
 Primera version del Portafolio (para uso de Bootcamp):
-Tecnologias ocupadas: HTML, CSS, Javascript, js, bootstrap
+Tecnologias ocupadas: HTML, CSS, JS, bootstrap, JQuery
