@@ -3,12 +3,101 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bootstrap Site</title>
+  <title>Ecommerce Site</title>
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css" integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/estilos.css">
   <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
   <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js" integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/" crossorigin="anonymous"></script>
 </head>
 <body>
-<h1>Hello!-Bootstrap</h1>
+   <!-- Barra de navegación -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">🛒 TechStore</a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero" id="inicio">
+        <h1>Bienvenido a TechStore</h1>
+        <p>Los mejores productos tecnológicos al mejor precio</p>
+    </div>
+
+    <!-- Productos -->
+    <div class="container" id="productos">
+        <h2 class="products-title">Nuestros Productos</h2>
+        <div class="products-grid" id="productsContainer"></div>
+    </div>
+
+    <!-- Carrito flotante -->
+    <div class="cart-icon" onclick="toggleCart()">
+        🛒
+        <span class="cart-count" id="cartCount">0</span>
+    </div>
+
+    <!-- Modal del carrito -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Carrito de Compras</h2>
+                <button class="close-cart" onclick="toggleCart()">×</button>
+            </div>
+            <div id="cartItems"></div>
+            <div class="cart-total">
+                Total: $<span id="cartTotal">0</span>
+            </div>
+            <button class="btn btn-checkout" onclick="checkout()">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- Modal de descripción del producto -->
+    <div class="product-modal" id="productModal">
+        <div class="product-modal-content">
+            <button class="close-cart close-product-btn" onclick="closeProductModal()">×</button>
+            <h2 id="modalTitle"></h2>
+            <div id="modalImage" class="product-modal-image"></div>
+            <p id="modalDescription" class="modal-description"></p>
+            <p class="modal-price">$<span id="modalPrice"></span></p>
+            <button class="btn" onclick="addToCartFromModal()">Agregar al Carrito</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sobre Nosotros</h3>
+                <p>TechStore es tu tienda de confianza para productos tecnológicos de calidad.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#ofertas">Ofertas</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <ul>
+                    <li>📧 info@techstore.com</li>
+                    <li>📞 +123 456 7890</li>
+                    <li>📍 Calle Principal 123, Ciudad</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 TechStore. Todos los derechos reservados. web creada por Darwin Hans</p>
+        </div>
+    </footer>
+
+    <!-- scripts al final: corregir ruta al archivo real -->
+    <script src="assets/js/funcionalidades.js"></script>
 </body>
 </html>
